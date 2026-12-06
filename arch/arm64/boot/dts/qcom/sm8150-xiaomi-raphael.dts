@@ -241,7 +241,6 @@
 			console-size = <0x400000>;
 			pmsg-size = <0x200000>;
 			ecc-size = <8>;
-			no-map;
 		};
 
 		rmtfs_mem: memory@fe101000 {
